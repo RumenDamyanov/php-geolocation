@@ -27,7 +27,8 @@
         "issues": "https://github.com/RumenDamyanov/php-geolocation/issues",
         "source": "https://github.com/RumenDamyanov/php-geolocation",
         "docs": "https://github.com/RumenDamyanov/php-geolocation/wiki",
-        "funding": "https://github.com/sponsors/RumenDamyanov"
+        "funding": "https://github.com/sponsors/RumenDamyanov",
+        "wiki": "https://github.com/RumenDamyanov/php-geolocation/wiki"
     },
     "funding": [
         {
@@ -36,12 +37,13 @@
         }
     ],
     "require": {
-        "php": "^8.3"
+        "php": ">=8.3"
     },
     "require-dev": {
         "pestphp/pest": "^4.0",
-        "phpstan/phpstan": "^2.0",
-        "squizlabs/php_codesniffer": "^3.9 || ^4.0"
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0",
+        "squizlabs/php_codesniffer": "^4.0"
     },
     "autoload": {
         "psr-4": {
@@ -54,31 +56,26 @@
         }
     },
     "config": {
-        "platform": {
-            "php": "8.3.36"
-        },
         "allow-plugins": {
             "pestphp/pest-plugin": true
-        }
+        },
+        "sort-packages": true,
+        "optimize-autoloader": true
     },
     "scripts": {
-        "test": "./vendor/bin/pest",
-        "test:coverage": "./vendor/bin/pest --coverage",
-        "test:coverage-html": "./vendor/bin/pest --coverage-html coverage",
-        "test:coverage-xml": "./vendor/bin/pest --coverage-clover=coverage.xml",
-        "analyze": "./vendor/bin/phpstan analyse --level=6 src",
-        "analyze:max": "./vendor/bin/phpstan analyse --level=max src",
-        "style": "./vendor/bin/phpcs src",
-        "style-fix": "./vendor/bin/phpcbf src",
+        "test": "pest",
+        "coverage": "pest --coverage",
+        "coverage-html": "pest --coverage-html=build/coverage-html --coverage-clover=coverage.xml",
+        "analyze": "phpstan analyse --configuration=phpstan.neon",
+        "style": "phpcs --standard=phpcs.xml src tests",
+        "style-fix": "phpcbf --standard=phpcs.xml src tests",
         "quality": [
             "@test",
             "@analyze",
             "@style"
         ],
-        "ci": [
-            "@test:coverage-xml",
-            "@analyze",
-            "@style"
-        ]
-    }
+        "fix": "@style-fix"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }

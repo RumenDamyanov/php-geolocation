@@ -1,11 +1,27 @@
-# php-geolocation
+# **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation) package**
 
-[![CI](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/ci.yml)
-[![Analyze](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/analyze.yml/badge.svg?branch=master)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/analyze.yml)
-[![Style](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/style.yml/badge.svg?branch=master)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/style.yml)
+[![CI](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/ci.yml)
+[![Analyze](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/analyze.yml/badge.svg)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/analyze.yml)
+[![Style](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/style.yml/badge.svg)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/style.yml)
+[![CodeQL](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/php-geolocation/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/php-geolocation/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/php-geolocation)
 
 A simple, framework-agnostic PHP utility for Cloudflare geolocation detection and client information extraction. Provides helpers to access geolocation, language, and client information (OS, browser, device, resolution) from HTTP headers.
+
+## 📦 Part of the Geolocation Family
+
+- 🐘 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - PHP 8.3+ implementation (this package)
+- 🔷 **[go-geolocation](https://github.com/RumenDamyanov/go-geolocation)** - Go implementation
+
+## 🔗 Recommended Projects
+
+- 📅 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - RFC 5545 calendar files for Laravel, Symfony, and plain PHP
+- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
+- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS and Atom feeds
+- 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
+- 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
+- 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
 
 ## Features
 
@@ -456,21 +472,12 @@ This project adheres to a [Code of Conduct](CODE_OF_CONDUCT.md). By participatin
 2. Create a feature branch
 3. Make your changes
 4. Run tests: `composer test`
-5. Run static analysis: `composer analyze`
-6. Check code style: `composer style`
+5. Run coverage: `composer coverage`
+6. Run static analysis: `composer analyze`
+7. Check code style: `composer style`
+8. Run all three: `composer quality`
 7. Submit a pull request
 
-## Related Projects
-
-### 🐹 Go Version
-
-- **[go-geolocation](https://github.com/RumenDamyanov/go-geolocation)** - Go adaptation of this package with similar functionality for the Go ecosystem
-
-### 🔮 Future Versions (Planned)
-
-- **Python version** - Python adaptation planned for future release
-- **WordPress plugin** - WordPress integration plugin planned
-- **Drupal module** - Drupal integration module planned
 
 ## Security
 

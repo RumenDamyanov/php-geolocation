@@ -5,7 +5,14 @@
 .phpunit.result.cache
 .phpunit.cache
 coverage-html/
-wiki/
+/wiki/
 .ai/
-
 composer.lock
+coverage.xml
+/build/
+/.cursor/
+/.idea/
+.phpunit.cache/
+.phpstan.cache/
+.phpcs-cache
+.php-cs-fixer.cache
