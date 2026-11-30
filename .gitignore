@@ -7,3 +7,5 @@
 coverage-html/
 wiki/
 .ai/
+
+composer.lock
