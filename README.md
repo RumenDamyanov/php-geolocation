@@ -13,6 +13,7 @@ A simple, framework-agnostic PHP utility for Cloudflare geolocation detection an
 
 - 🐘 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - PHP 8.3+ implementation (this package)
 - 🔷 **[go-geolocation](https://github.com/RumenDamyanov/go-geolocation)** - Go implementation
+- 🦀 **[rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation)** - Rust implementation
 
 ## 🔗 Recommended Projects
 
