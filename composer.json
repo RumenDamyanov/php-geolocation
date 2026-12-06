@@ -27,13 +27,13 @@
         "issues": "https://github.com/RumenDamyanov/php-geolocation/issues",
         "source": "https://github.com/RumenDamyanov/php-geolocation",
         "docs": "https://github.com/RumenDamyanov/php-geolocation/wiki",
-        "funding": "https://github.com/sponsors/RumenDamyanov",
+        "funding": "https://liberapay.com/RumenX",
         "wiki": "https://github.com/RumenDamyanov/php-geolocation/wiki"
     },
     "funding": [
         {
-            "type": "github",
-            "url": "https://github.com/sponsors/RumenDamyanov"
+            "type": "liberapay",
+            "url": "https://liberapay.com/RumenX"
         }
     ],
     "require": {
