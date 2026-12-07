@@ -11,7 +11,7 @@ A simple, framework-agnostic PHP utility for Cloudflare geolocation detection an
 
 ## 📦 Part of the Geolocation Family
 
-- 🐘 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - PHP 8.3+ implementation (this package)
+- 🐘 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - PHP 8.4+ implementation (this package)
 - 🔷 **[go-geolocation](https://github.com/RumenDamyanov/go-geolocation)** - Go implementation
 - 🦀 **[rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation)** - Rust implementation
 
@@ -23,6 +23,8 @@ A simple, framework-agnostic PHP utility for Cloudflare geolocation detection an
 - 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
 - 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
 - 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
+- 🧮 **[php-assign](https://github.com/RumenDamyanov/php-assign)** - linear assignment for rectangular cost tables
+- 🔤 **[php-langid](https://github.com/RumenDamyanov/php-langid)** - language detection for text and files
 
 ## Features
 
@@ -76,7 +78,7 @@ This package is intentionally designed as a **simple utility library** rather th
 - **Developer control**: You decide how and when to use geolocation data
 
 ### 📦 Minimal Dependencies
-- **Zero runtime dependencies**: Only requires PHP 8.3+
+- **Zero runtime dependencies**: Only requires PHP 8.4+
 - **Small footprint**: Single class, focused functionality
 - **Fast installation**: No complex dependency trees
 - **Version compatibility**: No framework version constraints
